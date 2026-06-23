@@ -1,0 +1,12 @@
+.streamlit/secrets.toml
+data/private_expenses.db
+data/expenses.db
+expenses.csv
+expenses - Copy.csv
+expenses_summary.md
+expenses_summary.doc
+expenses_summary.xls
+expenses_summary_files/
+test.xls
+__pycache__/
+*.pyc
